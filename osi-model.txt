@@ -1,0 +1,106 @@
+# 🌐 OSI Model – Structured Notes for Cyber Security
+
+The OSI (Open Systems Interconnection) Model is a conceptual framework used to understand how data is transmitted across a network.
+It divides communication into **7 distinct layers**, each with a specific role.
+
+## 🧱 OSI Model Layers
+
+| Layer No. | Layer Name   | Key Function                      | Examples        |
+| --------- | ------------ | --------------------------------- | --------------- |
+| 7         | Application  | User interface & network services | HTTP, FTP, SMTP |
+| 6         | Presentation | Data formatting, encryption       | SSL/TLS         |
+| 5         | Session      | Session management                | NetBIOS         |
+| 4         | Transport    | Reliable data transfer            | TCP, UDP        |
+| 3         | Network      | Routing & logical addressing      | IP              |
+| 2         | Data Link    | MAC addressing & frame handling   | Ethernet        |
+| 1         | Physical     | Transmission of raw bits          | Cables, Signals |
+
+## 🔍 Layer-wise Explanation
+
+### 🔹 Application Layer (Layer 7)
+
+Provides services directly to end users.
+Handles protocols like HTTP, FTP, SMTP.
+
+---
+
+### 🔹 Presentation Layer (Layer 6)
+
+Responsible for:
+
+* Data formatting
+* Encryption / Decryption
+* Compression
+
+---
+
+### 🔹 Session Layer (Layer 5)
+
+* Establishes, manages, and terminates sessions
+* Maintains communication between systems
+
+---
+
+### 🔹 Transport Layer (Layer 4)
+
+* Ensures reliable data delivery
+* Protocols:
+
+  * TCP (Reliable)
+  * UDP (Fast but unreliable)
+
+---
+
+### 🔹 Network Layer (Layer 3)
+
+* Handles routing
+* Uses IP addressing
+* Determines best path for data
+
+---
+
+### 🔹 Data Link Layer (Layer 2)
+
+* Uses MAC addresses
+* Error detection
+* Devices: Switches
+
+---
+
+### 🔹 Physical Layer (Layer 1)
+
+* Transmits raw bits (0s and 1s)
+* Includes cables, connectors, signals
+
+---
+
+## 🧠 Mnemonic
+
+**All People Seem To Need Data Processing**
+
+(Application → Physical)
+
+---
+
+## 🔐 Role in Cyber Security
+
+| Layer | Security Relevance                |
+| ----- | --------------------------------- |
+| 7     | Web attacks (XSS, SQL Injection)  |
+| 4     | Port scanning, firewall filtering |
+| 3     | IP spoofing                       |
+| 2     | MAC spoofing                      |
+
+---
+
+## 🎯 Importance
+
+* Foundation of networking concepts
+* Helps in troubleshooting
+* Essential for SOC Analysts
+
+---
+
+## 👨‍💻 Author
+
+**Manu Rana**
